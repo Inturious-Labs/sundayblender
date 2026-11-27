@@ -51,6 +51,10 @@ podcast:
 
 ## Nature & Environment
 
+![Hummingbird](./humming.jpg)
+
+Scientists have recorded the longest hummingbird migration ever: a male **rufous hummingbird** flew `6,526` kilometers (`4,055` miles) from Alabama to Alaska in `38` days. The bird was tagged on March 27, 2025, in **Lillian**, **Alabama**, with a **BlūMorpho** tracker weighing `0.06` grams, about as much as a grain of rice. Scientists led by **Emma M. Rhodes** of the **University of Memphis** built it. The tracker is powered by a tiny solar cell, has no battery, and sends a Bluetooth signal every `3` seconds. Phones, tablets, and computers within about `200` meters automatically relay the signal to a database. The bird crossed northern **Mexico**, then headed north along the Pacific coast to **Juneau**, **Alaska**, where it was last detected on May 3, 2025. The `6,526`-kilometer route was rebuilt from those signals, beating the old record by about `25%`. The straight-line distance from release to final detection was `4,730` kilometers.
+
 ## Science
 
 ![Riemann](./riemann.jpg)
