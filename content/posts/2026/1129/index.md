@@ -69,6 +69,10 @@ Prime numbers like `2`, `3`, `5`, `7`, and `11` are the building blocks of all w
 
 ## Lifestyle, Entertainment & Culture
 
+![Thanksgiving](./thanks.jpg)
+
+Americans celebrated **Thanksgiving** on Thursday, November 26, a holiday that traces back to a three-day harvest feast in `1621`, when about `90` **Wampanoag** men, led by their chief **Massasoit**, joined roughly `50` English colonists in what is now **Plymouth**, **Massachusetts**. The Wampanoag brought `5` deer, and the two groups spent the days eating and playing games, though no one called it Thanksgiving and no menu survives. It became a yearly national holiday only in `1863`, after decades of campaigning by magazine editor **Sarah Josepha Hale**, who also wrote the nursery rhyme **“Mary Had a Little Lamb.”** In `1939`, President **Franklin Roosevelt** moved the holiday a week earlier to give stores a longer Christmas shopping season, but about half the states refused, critics nicknamed it “Franksgiving,” and **Congress** settled the matter in `1941` by fixing it to the fourth Thursday of November. Today, families gather for turkey, stuffing, cranberry sauce, and pumpkin pie, watch American football, and tune in to the **Macy's Thanksgiving Day Parade** in **New York**, which began in `1924` with live zoo animals before giant balloons took over in `1927`. **Canada** has its own Thanksgiving, on the second Monday of October.
+
 ## Sports
 
 ![Wembanyama](./wembanyama.jpg)
