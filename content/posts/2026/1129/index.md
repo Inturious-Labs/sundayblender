@@ -77,6 +77,10 @@ On November 29, 1982, **Michael Jackson**'s album **Thriller** was rushed out af
 
 ## Funny
 
+![Friends](./friends.jpg)
+
+*This is a cartoon by Paul Noth from the New Yorker magazine.*
+
 ---
 
 ## Previous Issues
