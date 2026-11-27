@@ -47,6 +47,10 @@ podcast:
 
 ## Math
 
+![hanoi](./hanoi.jpg)
+
+The **Tower of Hanoi**, invented by the French mathematician **Édouard Lucas** in `1883`, has `3` rods and a stack of disks, largest at the bottom. The goal is to move the whole stack to another rod, `1` disk at a time, never putting a bigger disk on a smaller one. To help sales, Lucas added a made-up legend: priests in a temple in **Benares**, **India**, are moving a tower of `64` golden disks, and when they finish, the world will end. The math gives everyone plenty of time to finish their homework. To move any stack, you first shift every disk above the bottom one out of the way, move the bottom disk, then rebuild the rest on top of it, so each extra disk doubles the work, plus `1` move. `3` disks take `7` moves, Lucas's original `8`-disk toy takes `255`, and the priests' `64` disks need `18,446,744,073,709,551,615`. At `1` move per second, that is about `585 billion` years, roughly `42` times the age of the universe so far.
+
 ## Lifestyle, Entertainment & Culture
 
 ## Sports
