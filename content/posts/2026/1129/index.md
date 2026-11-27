@@ -87,6 +87,10 @@ British author **M. John Harrison** won the `2026` **Booker Prize**, one of the 
 
 **Victor Wembanyama** scored `50` points on Saturday, November 21, as the **San Antonio Spurs** beat the **New Orleans Pelicans** `114-91`. The `7-foot-4` French center had `32` points by halftime, made `20` of his `29` shots, and reached `50` in the fourth quarter with back-to-back 3-pointers. He also had `5` blocks and `4` steals. No player had scored `50` points with `5` blocks and `5` 3-pointers in the same game since the **NBA** added the 3-point line in `1979`, and he joined Spurs legend **David Robinson** as the only players with more than one 50-point, 5-block game since blocks were first counted in `1973`. It was his third 50-point game and his second this month, after a career-high `52` against Dallas on November 4. Afterward, he joked that he had to put on a show for singer **Selena Gomez**, who was sitting courtside. The win took the Spurs to `14-3`, tied for the best record in the league.
 
+![NFL](./nfl.jpg)
+
+All three **NFL** games on Thanksgiving, Thursday, November 26, were won in the final seconds, making it the first day in NFL history on which every game had a go-ahead score in the last minute, according to the **Elias Sports Bureau**. In Detroit, the **Chicago Bears** trailed the **Detroit Lions** `35-24` in the fourth quarter, then came back to win `39-35` when quarterback **Caleb Williams** threw a 6-yard touchdown pass to **Rome Odunze** with `3` seconds left. The win put the Bears, now `9-2`, in first place in their division. In Dallas, the **Dallas Cowboys** led the **Philadelphia Eagles** `28-10` at halftime, but the Eagles scored `22` points in the fourth quarter and won `39-38` on a 59-yard field goal by **Jake Elliott** in the final seconds. The night game was a low-scoring battle in heavy wind and rain, and the **Buffalo Bills** beat the **Kansas City Chiefs** `13-10` when **Tyler Bass** kicked a long field goal as time expired. Buffalo is now `10-1`, the best record in the league.
+
 ## This Day in History
 
 ![Thriller](./thriller.jpg)
