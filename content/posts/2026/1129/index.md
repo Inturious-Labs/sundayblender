@@ -53,6 +53,10 @@ podcast:
 
 ## Science
 
+![Riemann](./riemann.jpg)
+
+On November 20, **Levent Alpöge**, a mathematician at the AI company **Anthropic**, announced that he believes he has proved the **Riemann hypothesis** with the help of the company's AI model, **Claude**. Posed in `1859`, the hypothesis would explain how prime numbers are spread out, including how many exist below any given number, and many results in mathematics were built on the assumption that it is true. Instead of a paper, Alpöge released about `17 million` lines of code written in **Lean**, a program that checks every step of a proof automatically. He said an English version written by Claude ran past `250,000` pages, and that near the end, Claude's grasp of the math went well beyond his own. A day later, the groups behind Lean and its main math library said they had full confidence the proof is correct. Many mathematicians still say a computer check alone is not enough, because no human has read the argument. To win the `$1 million` prize for solving the problem, a proof must appear in a peer-reviewed journal and survive at least two years of scrutiny.
+
 ## Math
 
 ![hanoi](./hanoi.jpg)
