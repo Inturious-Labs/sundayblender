@@ -53,6 +53,10 @@ podcast:
 
 ## This Day in History
 
+![Thriller](./thriller.jpg)
+
+On November 29, 1982, **Michael Jackson**'s album **Thriller** was rushed out after copies leaked to radio stations early. Jackson recorded it in Los Angeles with producer **Quincy Jones**, and he later said his goal was to make every song strong enough to be a hit single on its own. He came close: `7` of its `9` songs reached the US top `10`, the first album ever to do that. In May 1983, Jackson sang **“Billie Jean”** on a television special and did the moonwalk in public for the first time, and sales of the album climbed to about `1 million` copies a week. Thriller spent `37` weeks at number one in the US, won a record `8` Grammy Awards in 1984, and was named the best-selling album of all time by **Guinness World Records** that same year. It still holds that title today, with Guinness estimating sales of more than `67 million` copies worldwide.
+
 ## Art of the Week
 
 ## Funny
