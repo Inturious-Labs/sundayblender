@@ -39,6 +39,10 @@ podcast:
 
 ## Global
 
+![Shanghai](./shanghai.jpg)
+
+**Shanghai** welcomed `6.26 million` foreign visitors from January through September this year, up `29.5%` from the same period last year. **South Korea** sent the most, followed by **Russia** and the **US**, with **Thailand** and **Malaysia** also near the top, and visitors from **Europe** and **North America** have been steadily returning. Part of the draw is a busy calendar: the **World Artificial Intelligence Conference**, the **WorldSkills Competition**, an international arts festival, and the **China International Import Expo** all brought business travelers, competitors, and tourists to the city this year. Most visitors now plan their own trips, and fewer than `3%` come with a travel agency. They are no longer found only at landmarks like the **Bund** and **Yu Garden** but also in supermarkets, snack shops, neighborhood food markets, and art districts. One tailoring market on the **South Bund** went viral on overseas social media for affordable custom-made clothes, and about `60%` of its customers now come from abroad. By the end of October, Shanghai had received `7.25 million` foreign visitors, already more than its record for all of `2025`.
+
 ## Economy & Finance
 
 ![Jensen Huang](./jensen.jpg)
