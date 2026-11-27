@@ -41,6 +41,10 @@ podcast:
 
 ## Economy & Finance
 
+![Jensen Huang](./jensen.jpg)
+
+**Jensen Huang** is back as CEO of **Nvidia**, the company he co-founded more than three decades ago, less than two weeks after he stepped down over a personal scandal. Few people did more to make today's AI possible. Long before AI was popular, Huang bet his company on turning chips built for video games into machines that could train artificial intelligence, and that bet is why **ChatGPT** and most of the world's major AI systems were built on Nvidia chips. While he was away, support poured in. Nvidia employees flooded an internal message board urging him to return, and **Sequoia** investor **Shaun Maguire** called Huang “irreplaceable for America's AI leadership,” a view **Elon Musk** endorsed. Supporters compared him to **Steve Jobs**, who was pushed out of **Apple** and later returned to rescue it from near bankruptcy. The business he built kept roaring without him: days after he left, Nvidia reported record quarterly revenue of `$115.8 billion`, more than double a year earlier. Nvidia's board said it believes Huang “is the right person to lead **Nvidia**” and voted to reinstate him. Investors agreed: on the day he returned, Nvidia's stock closed `31%` higher.
+
 ## Nature & Environment
 
 ## Science
