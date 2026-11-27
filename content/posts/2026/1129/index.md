@@ -55,6 +55,10 @@ The **Tower of Hanoi**, invented by the French mathematician **Édouard Lucas** 
 
 ## Sports
 
+![Wembanyama](./wembanyama.jpg)
+
+**Victor Wembanyama** scored `50` points on Saturday, November 21, as the **San Antonio Spurs** beat the **New Orleans Pelicans** `114-91`. The `7-foot-4` French center had `32` points by halftime, made `20` of his `29` shots, and reached `50` in the fourth quarter with back-to-back 3-pointers. He also had `5` blocks and `4` steals. No player had scored `50` points with `5` blocks and `5` 3-pointers in the same game since the **NBA** added the 3-point line in `1979`, and he joined Spurs legend **David Robinson** as the only players with more than `1` 50-point, `5`-block game since blocks were first counted in `1973`. It was his third `50`-point game and his second this month, after a career-high `52` against Dallas on November 4. Afterward, he joked that he had to put on a show for singer **Selena Gomez**, who was sitting courtside. The win took the Spurs to `14-3`, tied for the best record in the league.
+
 ## This Day in History
 
 ![Thriller](./thriller.jpg)
