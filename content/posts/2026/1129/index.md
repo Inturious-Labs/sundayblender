@@ -99,6 +99,10 @@ On November 29, 1982, **Michael Jackson**'s album **Thriller** was rushed out af
 
 ## Art of the Week
 
+![Brutalism](./brutalism.jpg)
+
+**Brutalism**, the style of bold, blocky buildings made of bare concrete, gets its name from **béton brut**, French for "raw concrete," though the British critic who made the term popular also enjoyed the joke about "brutal." Its most famous early example is the **Unité d'Habitation** in **Marseille**, **France**, designed by the Swiss-French architect **Le Corbusier**. France's government asked him to build it in `1945`, when the country badly needed homes after World War II, and it opened in `1952`. Instead of the smooth white walls of his earlier buildings, Le Corbusier left the concrete bare, still showing the grain of the wooden planks it was poured into. He wanted the building to work like a village stacked on stilts: its `337` apartments, in `23` different layouts, house about `1,600` people, with indoor shopping streets, a hotel, a school, a pool, and a rooftop terrace. Architects around the world copied the idea, and critics later blamed the building for inspiring countless cheap concrete apartment blocks. The original is still lived in today, and in `2016` it was added to **UNESCO**'s **World Heritage List** along with `16` other works by Le Corbusier.
+
 ## Funny
 
 ![Friends](./friends.jpg)
