@@ -37,9 +37,9 @@ podcast:
 
 As a self-taught programmer, I used to take pride in my ability to work with the command-line interface (“CLI”), write in Markdown files, and use various CLI tools like bash scripting. I felt everything was deterministic. I was in control of the machines.
 
-However, for this issue of the Sunday Blender, I did not touch the source file index.md even once. The editing was handled completely by Qwen3.8-Next-Flash, a robust open-weight AI model from Alibaba, which runs on my new Mac Studio 256GiB. It also fetched the images for me directly from the web.
+However, for this issue of the Sunday Blender, I did not touch the source file index.md even once. The editing was handled completely by Qwen3.8-Flash-Next, a robust open-weight AI model from Alibaba, which runs on my new Mac Studio 256GB. It also fetched the images for me directly from the web.
 
-I was surprised by the intelligence of this local AI model, but a bigger surprise was the realization that my human touch in this workflow has become a bottleneck. When I passed the nitty-gritty copy-n-paste job to AI, the process ran much more fluidly, and I felt liberated. I could focus on spending time on pure human judgment.
+I was surprised by the intelligence of this local AI model, but a bigger surprise was the realization that my human touch in this workflow has become a bottleneck. When I passed the nitty-gritty copy-and-paste job to AI, the process ran much more fluidly, and I felt liberated. I could spend that time on pure human judgment.
 
 Only if I dare to try.
 
