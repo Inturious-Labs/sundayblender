@@ -1,9 +1,9 @@
 ---
-title: Title Placeholder
+title: The Attack of the Machines for the Riemann Hypothesis
 date: 2026-11-29
 issue: 72
-slug: title-placeholder-1129
-description: Description placeholder - brief summary of this issue
+slug: the-attack-of-the-machines-for-the-riemann-hypothesis
+description: An AI helps prove the Riemann hypothesis, Wembanyama scores 50, a hummingbird flies 6,526 km, and Earth stays above 2°C for six straight days
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
 featured_image_alt: "Hero image alt text placeholder"
