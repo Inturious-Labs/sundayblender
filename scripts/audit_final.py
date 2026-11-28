@@ -9,6 +9,9 @@ Usage: Run from within the article folder (content/posts/YYYY/MMDD/)
 
 import sys
 import re
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 from datetime import datetime
 
@@ -26,6 +29,76 @@ def get_repo_root():
     for parent in [cwd] + list(cwd.parents):
         if (parent / "hugo.toml").exists():
             return parent
+    return None
+
+
+def build_site(repo_root):
+    """Build the site into a throwaway directory with --buildFuture.
+
+    public/ is only a fallback, because two of its usual states make this audit
+    report failures that are not real:
+
+    - An issue is dated the coming Sunday, and Hugo drops future-dated pages
+      unless --buildFuture is passed. A plain `hugo` run leaves public/index.xml
+      without the very article being audited, so the RSS check cries wolf.
+    - `--minify` strips quotes from attribute values (name=twitter:card,
+      rel=canonical), so the HTML checks parse tags below instead of matching
+      fixed quoted strings.
+
+    Returns the build directory, or None when Hugo is missing or fails.
+    """
+    hugo = shutil.which("hugo")
+    if not hugo:
+        return None
+
+    build_dir = Path(tempfile.mkdtemp(prefix="tsb-audit-"))
+    try:
+        result = subprocess.run(
+            [hugo, "--buildFuture", "--quiet", "--destination", str(build_dir)],
+            cwd=str(repo_root), capture_output=True, text=True, timeout=600,
+        )
+    except (subprocess.TimeoutExpired, OSError):
+        shutil.rmtree(build_dir, ignore_errors=True)
+        return None
+
+    if result.returncode != 0:
+        shutil.rmtree(build_dir, ignore_errors=True)
+        return None
+    return build_dir
+
+
+# Attributes are read per tag rather than matched as fixed strings, so values
+# may be quoted, single-quoted, or bare the way Hugo's --minify leaves them.
+_TAG_RE = re.compile(
+    r'<(meta|link)\b((?:\s+[\w:-]+=(?:"[^"]*"|\'[^\']*\'|[^\s">]+))*)', re.IGNORECASE)
+_ATTR_RE = re.compile(r'([\w:-]+)=(?:"([^"]*)"|\'([^\']*)\'|([^\s">]+))')
+
+
+def _tags(content, kind):
+    """Yield {attr: value} for every <meta> or <link> tag in content."""
+    for match in _TAG_RE.finditer(content):
+        if match.group(1).lower() != kind:
+            continue
+        attrs = {}
+        for attr in _ATTR_RE.finditer(match.group(2)):
+            value = next((group for group in attr.groups()[1:] if group is not None), "")
+            attrs.setdefault(attr.group(1).lower(), value)
+        yield attrs
+
+
+def meta_content(content, name):
+    """The content= of the <meta> whose name or property is `name`, else None."""
+    for attrs in _tags(content, "meta"):
+        if attrs.get("name") == name or attrs.get("property") == name:
+            return attrs.get("content")
+    return None
+
+
+def link_href(content, rel):
+    """The href= of the <link> whose rel is `rel`, else None."""
+    for attrs in _tags(content, "link"):
+        if attrs.get("rel") == rel:
+            return attrs.get("href")
     return None
 
 
@@ -100,20 +173,14 @@ def check_html_seo(html_path, errors, warnings, passed):
     content = html_path.read_text()
 
     # Check canonical URL
-    canonical_match = re.search(r'<link\s+rel=["\']canonical["\']\s+href=["\']([^"\']+)["\']', content)
-    if not canonical_match:
-        canonical_match = re.search(r'<link\s+href=["\']([^"\']+)["\']\s+rel=["\']canonical["\']', content)
-    if canonical_match:
+    if link_href(content, 'canonical'):
         passed.append("Canonical URL is set")
     else:
         errors.append("Canonical URL not found")
 
     # Check og:title length (max 60 chars)
-    og_title_match = re.search(r'<meta\s+property=["\']og:title["\']\s+content=["\']([^"\']+)["\']', content)
-    if not og_title_match:
-        og_title_match = re.search(r'<meta\s+content=["\']([^"\']+)["\']\s+property=["\']og:title["\']', content)
-    if og_title_match:
-        og_title = og_title_match.group(1)
+    og_title = meta_content(content, 'og:title')
+    if og_title is not None:
         if len(og_title) > 60:
             warnings.append(f"og:title exceeds 60 chars ({len(og_title)} chars)")
         else:
@@ -122,11 +189,8 @@ def check_html_seo(html_path, errors, warnings, passed):
         warnings.append("og:title meta tag not found")
 
     # Check og:description length (max 200 chars)
-    og_desc_match = re.search(r'<meta\s+property=["\']og:description["\']\s+content=["\']([^"\']+)["\']', content)
-    if not og_desc_match:
-        og_desc_match = re.search(r'<meta\s+content=["\']([^"\']+)["\']\s+property=["\']og:description["\']', content)
-    if og_desc_match:
-        og_desc = og_desc_match.group(1)
+    og_desc = meta_content(content, 'og:description')
+    if og_desc is not None:
         if len(og_desc) > 200:
             warnings.append(f"og:description exceeds 200 chars ({len(og_desc)} chars)")
         else:
@@ -190,12 +254,8 @@ def check_twitter_card(html_path, errors, warnings, passed):
     content = html_path.read_text()
 
     # Check for twitter:card meta tag
-    card_match = re.search(r'<meta\s+(?:name|property)=["\']twitter:card["\']\s+content=["\']([^"\']+)["\']', content)
-    if not card_match:
-        card_match = re.search(r'<meta\s+content=["\']([^"\']+)["\']\s+(?:name|property)=["\']twitter:card["\']', content)
-
-    if card_match:
-        card_type = card_match.group(1)
+    card_type = meta_content(content, 'twitter:card')
+    if card_type is not None:
         if card_type != 'summary_large_image':
             warnings.append(f"Twitter card is '{card_type}', expected 'summary_large_image'")
         else:
@@ -204,12 +264,8 @@ def check_twitter_card(html_path, errors, warnings, passed):
         errors.append("Twitter card meta tag not found")
 
     # Check for twitter:image meta tag
-    image_match = re.search(r'<meta\s+(?:name|property)=["\']twitter:image["\']\s+content=["\']([^"\']+)["\']', content)
-    if not image_match:
-        image_match = re.search(r'<meta\s+content=["\']([^"\']+)["\']\s+(?:name|property)=["\']twitter:image["\']', content)
-
-    if image_match:
-        image_url = image_match.group(1)
+    image_url = meta_content(content, 'twitter:image')
+    if image_url is not None:
         if not image_url or image_url == '':
             errors.append("Twitter image URL is empty")
         else:
@@ -218,19 +274,15 @@ def check_twitter_card(html_path, errors, warnings, passed):
         errors.append("Twitter image meta tag not found")
 
     # Check og:image as well
-    og_image_match = re.search(r'<meta\s+(?:name|property)=["\']og:image["\']\s+content=["\']([^"\']+)["\']', content)
-    if not og_image_match:
-        og_image_match = re.search(r'<meta\s+content=["\']([^"\']+)["\']\s+(?:name|property)=["\']og:image["\']', content)
-
-    if not og_image_match:
+    if meta_content(content, 'og:image') is None:
         warnings.append("og:image meta tag not found")
     else:
         passed.append("og:image meta tag is set")
 
 
-def check_main_rss(repo_root, slug, date_str, errors, warnings, passed):
+def check_main_rss(html_root, slug, date_str, errors, warnings, passed):
     """Check main RSS feed includes the article."""
-    rss_path = repo_root / "public" / "index.xml"
+    rss_path = html_root / "index.xml"
 
     if not rss_path.exists():
         errors.append("Main RSS feed (index.xml) not found - run 'hugo' first")
@@ -385,11 +437,28 @@ def main():
         print(f"{RED}❌ Error: Could not find repo root{NC}")
         sys.exit(1)
 
-    html_path = repo_root / "public" / "p" / slug / "index.html"
+    # Build a private copy so nothing below depends on how public/ happens to
+    # have been built last (see build_site).
+    build_dir = build_site(repo_root)
+    html_root = build_dir or repo_root / "public"
+
+    if build_dir:
+        print(f"{BLUE}Build: {NC}fresh 'hugo --buildFuture' (public/ deliberately ignored)")
+    else:
+        print(f"{YELLOW}Build: {NC}Hugo unavailable, auditing the existing public/ instead")
+    print()
+
+    html_path = html_root / "p" / slug / "index.html"
 
     errors = []
     warnings = []
     passed = []
+
+    if not build_dir:
+        warnings.append(
+            "Hugo did not run, so public/ was audited as found - it may be stale, "
+            "minified, or missing a future-dated article"
+        )
 
     # Run all checks
     check_seo_length(frontmatter, errors, warnings, passed)
@@ -401,10 +470,20 @@ def main():
     check_mp3_exists(cwd, date_str, errors, warnings, passed)
     check_media_archived(cwd, date_str, errors, warnings, passed)
     check_podcast_frontmatter(frontmatter, errors, warnings, passed)
-    check_twitter_card(html_path, errors, warnings, passed)
-    check_html_seo(html_path, errors, warnings, passed)
-    check_hero_image_in_html(html_path, errors, warnings, passed)
-    check_main_rss(repo_root, slug, date_str, errors, warnings, passed)
+    if html_path.exists():
+        check_twitter_card(html_path, errors, warnings, passed)
+        check_html_seo(html_path, errors, warnings, passed)
+        check_hero_image_in_html(html_path, errors, warnings, passed)
+    else:
+        errors.append(
+            f"No built page for '{slug}' in the "
+            f"{'fresh --buildFuture build' if build_dir else 'public/ build'} - "
+            f"set draft: false and check the issue date is not skipped as future-dated"
+        )
+    check_main_rss(html_root, slug, date_str, errors, warnings, passed)
+
+    if build_dir:
+        shutil.rmtree(build_dir, ignore_errors=True)
 
     # Print results - passed checks first
     if passed:

@@ -240,6 +240,36 @@ def check_sections(body, errors, warnings):
             errors.append(f"Section is empty: {section}")
 
 
+# A paragraph that is only a thematic break: ---, ***, _ _ _
+HORIZONTAL_RULE = re.compile(r'([-*_])[ \t]*(\1[ \t]*){2,}$')
+
+# A standalone italic caption, e.g. *Cartoon by Ali Solomon on the New Yorker*
+# or a quoted cartoon line. Checked on single lines only, and [^*] keeps a
+# paragraph opening with **bold** story text counted.
+ITALIC_CAPTION = re.compile(r'^\*[^*][^\n]*\*$')
+
+
+def is_story_paragraph(paragraph):
+    """True if the paragraph is story text, not an image, caption or separator.
+
+    A story is an image followed by a paragraph, so anything else that appears
+    between them must not be counted as a story: the closing `---` separator,
+    a `>` blockquote caption, or a standalone *italic* credit line.
+    """
+    text = paragraph.strip()
+    if not text:
+        return False
+    if text.startswith('!['):        # the story image itself
+        return False
+    if text.startswith('>'):         # blockquote caption
+        return False
+    if HORIZONTAL_RULE.fullmatch(text):
+        return False
+    if ITALIC_CAPTION.match(text):
+        return False
+    return True
+
+
 def check_story_images(body, errors, warnings):
     """Check each story has an image reference.
 
@@ -267,13 +297,10 @@ def check_story_images(body, errors, warnings):
         if not section_content.strip() or section_content.strip().startswith('---'):
             continue
 
-        # Count stories by paragraphs (non-empty text blocks that aren't images)
-        # Each story = image + paragraph, so we count non-image paragraphs
+        # Count stories by paragraphs. Each story = image + paragraph, so
+        # captions and separators between them must not inflate the count.
         paragraphs = re.split(r'\n\s*\n', section_content.strip())
-        story_paragraphs = [
-            p.strip() for p in paragraphs
-            if p.strip() and not p.strip().startswith('![')
-        ]
+        story_paragraphs = [p for p in paragraphs if is_story_paragraph(p)]
 
         # Find images in this section
         images = re.findall(r'!\[([^\]]*)\]\(([^)]+)\)', section_content)
