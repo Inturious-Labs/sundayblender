@@ -37,6 +37,10 @@ podcast:
 
 ## Tech
 
+![CrowdStrike](./crowdstrike.jpg)
+
+**CrowdStrike**, one of the world's biggest cybersecurity companies, agreed on November 23 to buy its rival **Zscaler** for `$43.9 billion`, the largest cybersecurity deal ever. The two companies guard against hackers in different ways. CrowdStrike protects the devices themselves, the laptops, phones, and computers that people use at work. Zscaler protects the connections between those devices and the apps and data they reach, using an idea called **“zero trust”**: instead of trusting anyone already inside a company's network, it checks every single connection, every time, before letting it through. Zscaler's system handles more than `750 billion` of those checks a day. Together, the companies say, they will be able to see both what is happening on a device and where its traffic is going, which they argue matters more now that businesses are starting to use **AI agents**, programs that act on their own and connect to many systems at once.
+
 ## Global
 
 ![Shanghai](./shanghai.jpg)
