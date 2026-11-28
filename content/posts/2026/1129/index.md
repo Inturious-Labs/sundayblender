@@ -107,6 +107,10 @@ A few days after returning from **Shenzhen**, US President **Donald Trump** said
 
 All three **NFL** games on Thanksgiving, Thursday, November 26, were won in the final seconds, making it the first day in NFL history on which every game had a go-ahead score in the last minute, according to the **Elias Sports Bureau**. In Detroit, the **Chicago Bears** trailed the **Detroit Lions** `35-24` in the fourth quarter, then came back to win `39-35` when quarterback **Caleb Williams** threw a 6-yard touchdown pass to **Rome Odunze** with `3` seconds left. The win put the Bears, now `9-2`, in first place in their division. In Dallas, the **Dallas Cowboys** led the **Philadelphia Eagles** `28-10` at halftime, but the Eagles scored `22` points in the fourth quarter and won `39-38` on a 59-yard field goal by **Jake Elliott** in the final seconds. The night game was a low-scoring battle in heavy wind and rain, and the **Buffalo Bills** beat the **Kansas City Chiefs** `13-10` when **Tyler Bass** kicked a long field goal as time expired. Buffalo is now `10-1`, the best record in the league.
 
+![Real Madrid](./madrid.jpg)
+
+**Real Madrid** came from behind to beat **PSV Eindhoven** `5-1` in the **Champions League** on Tuesday, November 24, scoring all five of their goals in the second half. PSV took the lead at the **Santiago Bernabéu** in Madrid in the 32nd minute, when **Ivan Perišić** scored from the penalty spot, and Madrid went into halftime trailing `1-0`. Coach **José Mourinho** brought on **Jude Bellingham** at the break, and the game turned. **Federico Valverde** tied the score five minutes into the second half, and Bellingham put Madrid ahead in the 60th minute with a goal the club called “a masterpiece.” **Kylian Mbappé** then scored twice, and **Vinícius Júnior** added the fifth in the 87th minute. Mbappé has now scored in every one of Madrid's Champions League games this season. Madrid have won all five of their matches in the competition so far and sit at the top of the table, with a trip to **Arsenal** next on December 9.
+
 ## This Day in History
 
 ![Thriller](./thriller.jpg)
