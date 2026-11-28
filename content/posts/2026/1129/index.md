@@ -6,7 +6,7 @@ slug: the-attack-of-the-machines-for-the-riemann-hypothesis
 description: An AI helps prove the Riemann hypothesis, Wembanyama scores 50, a hummingbird flies 6,526 km, and Earth stays above 2°C for six straight days
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
-featured_image_alt: "Hero image alt text placeholder"
+featured_image_alt: "Dot-mosaic portrait dissolving into pixels on a black background"
 images: ["hero.jpg"]
 draft: true
 enable_rapport: true
