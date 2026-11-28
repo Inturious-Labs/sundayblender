@@ -123,3 +123,7 @@ build/
 
 # Red Note cards and paste text are rebuilt from xhs-drafts.md (~8 MB a week)
 content/**/xhs/
+
+# Pi agent scratch: local settings and any project-local skill copies it drops
+# here. Skills Pi actually loads are tracked under .agents/skills/ instead.
+.pi/
