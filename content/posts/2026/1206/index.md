@@ -3,7 +3,7 @@ title: The Kids Are Taking Over
 date: 2026-12-06
 issue: 73
 slug: the-kids-are-taking-over
-description: Description placeholder - brief summary of this issue
+description: The kids are taking over: Eala, Ubed, and Antonelli rise, while AI reshapes news, money, and science
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
 featured_image_alt: "Hero image alt text placeholder"
@@ -16,7 +16,7 @@ podcast:
   duration: 0
   filesize: 0
   shownotes: |
-    In issue #73 (2026-12-06): Description placeholder - brief summary of this issue
+    In issue #73 (2026-12-06): The kids are taking over: Eala, Ubed, and Antonelli rise, while AI reshapes news, money, and science
 
     📖 Read the full newsletter article with pictures, comments, and likes:
     https://weekly.sundayblender.com/p/the-kids-are-taking-over/
