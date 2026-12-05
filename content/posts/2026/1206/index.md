@@ -97,6 +97,10 @@ Some puzzles are hard to solve but easy to check. Filling in a difficult **Sudok
 
 **Oxford** named **"slopaganda"** its **Oxford Word of the Year** for `2026` on `December 1`. The word blends "slop," low-quality material made by AI, with "propaganda," biased or misleading information spread to push a cause or viewpoint. Oxford defines it as low-quality propaganda produced with generative AI and widely distributed online, especially on social media. Its use rose about `1,300%` this year compared with last year. The term dates back to the `1920s`, when "slop" meant unappetizing mush and slopaganda described something poorly made or lacking thoughtfulness. At the end of `2025`, three academic researchers used it to study AI-made political messaging. It follows Oxford's `2016` Word of the Year, **post-truth**, which marked a time when feelings could outweigh facts.
 
+![Spotify Wrapped](./spotify.jpg)
+
+**Spotify** released its Wrapped year-end charts on `December 2`, and old songs ruled them. The most-streamed song in the world this year was **"End of Beginning"** by **Djo**, the music project of **Stranger Things** actor **Joe Keery**, released in `2022`. Only one of the top five songs came out this year, and the global top `10` also included **Justin Bieber** and **Nicki Minaj**'s **"Beauty And A Beat"** from `2012` and the **Goo Goo Dolls**' **"Iris"** from `1998`. **Michael Jackson**'s `1982` album **Thriller** was the sixth most-streamed album, and his song **"Billie Jean"** ranked ninth, after a new film about his life revived interest in his music. Puerto Rican star **Bad Bunny** was the world's most-streamed artist for a record fifth time, with more than `19.5 billion` streams, even though he released no new music this year. **Drake**, **Taylor Swift**, **The Weeknd** and **BTS** came next. Spotify also named the group **Katseye** its first-ever global breakthrough artist, after it doubled its streams across `167` countries.
+
 ## Sports
 
 ![Alex Eala](./eala.jpg)
