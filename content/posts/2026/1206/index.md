@@ -1,8 +1,8 @@
 ---
-title: Title Placeholder
+title: The Rise of Eala, Ubed, and Antonelli
 date: 2026-12-06
 issue: 73
-slug: title-placeholder-1206
+slug: the-rise-of-eala-ubed-and-antonelli
 description: Description placeholder - brief summary of this issue
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
@@ -19,7 +19,7 @@ podcast:
     In issue #73 (2026-12-06): Description placeholder - brief summary of this issue
 
     📖 Read the full newsletter article with pictures, comments, and likes:
-    https://weekly.sundayblender.com/p/title-placeholder-1206/
+    https://weekly.sundayblender.com/p/the-rise-of-eala-ubed-and-antonelli/
 
     The Sunday Blender is a weekly newsletter that reports top trending news around the world. It's made for curious English-speaking kids aged 8~15 who aspire for a bigger world and nurture a life-long habit of reading. Every new issue is delivered to your email inbox on Saturday. Each issue comes with 20~25 stories. Each story has no more than 100 words, in plain English with a picture. These stories cover Technology, Global, Economy & Finance, Nature & Environment, Science, Lifestyle & Culture, Sports, History, Art, and Comedy. It's about 10~15 minutes of reading time.
 
