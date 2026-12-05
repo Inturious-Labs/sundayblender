@@ -55,6 +55,10 @@ A powerful storm dumped months' worth of rain on parts of **Southern California*
 
 **Yuyuan Road** in **Shanghai** has been named one of the `28` coolest streets in the world for `2026` by **Time Out**, the **London**-based city guide. It came in at `No. 21` and was the only street from mainland **China** on the list, which was topped by **Song Wat Road** in **Bangkok**. Time Out's editors say a cool street is one where locals actually want to spend their time, with independent shops, good food and a character found nowhere else. Yuyuan Road, not to be confused with the famous **Yu Garden** tourist site, is more than a century old and shaded by plane trees. Grand old garden villas with hidden histories now sit beside small boutiques and specialty coffee shops. It is also one of `64` Shanghai roads the city has protected from ever being widened. Earlier this year, Time Out also ranked **Changning**, the district the road runs through, as the world's `26th` coolest neighborhood.
 
+![Visa-free travel](./visa.jpg)
+
+**China** announced on `December 1` that visitors from `49` countries can keep entering without a visa until the end of `2028`. The list includes `35` European countries, among them **France**, **Germany**, **Britain**, **Italy** and **Spain**, along with **Japan**, **South Korea**, **Australia**, **Canada** and **Brazil**. Travelers can stay up to `30 days` for tourism, business or visiting family and friends. The policy is called "unilateral" because China opened its doors on its own, without asking those countries to offer the same to Chinese travelers. It began three years ago as a trial with just six countries and has been extended and widened several times; it was due to expire at the end of this month. In `2024`, the first full year of the policy, visa-free trips into China more than doubled to over `20 million`, and in the first eight months of this year they rose another `27%`. **Shanghai**, **Beijing**, **Guangzhou** and **Shenzhen** are the top destinations, but visitors are spreading out, flying into `160` Chinese cities in the first half of this year.
+
 ## Economy & Finance
 
 ![Nasdaq](./nasdaq.jpg)
