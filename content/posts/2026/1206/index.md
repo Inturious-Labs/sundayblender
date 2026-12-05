@@ -77,6 +77,10 @@ A bird's egg has two jobs that seem to clash: it must be strong enough to hold t
 
 ## Science
 
+![Quantum computer](./quantum.jpg)
+
+An ordinary computer, from a phone to a supercomputer, works with bits that are either `0` or `1`. A quantum computer uses qubits, which can be in a blend of `0` and `1` at the same time, a bit like a spinning coin before it lands. Each qubit added doubles the number of possibilities it can hold, giving quantum computers a huge edge on certain kinds of problems. That could help scientists design new medicines, better batteries and cleaner ways to make fertilizer by simulating how molecules behave. It could also one day crack the codes that protect bank accounts and messages, which is why governments and tech companies are rushing to switch to new kinds of encryption. Small quantum computers already exist. The hard part is errors: qubits are so fragile that heat or vibration can scramble them, so they must be kept extremely cold. **Google**, **IBM** and **Microsoft** each aim to have a commercial quantum computer ready by `2029`, and smaller rivals such as **Quantinuum** are racing toward the same goal.
+
 ## Math
 
 ![P vs NP](./pvsnp.jpg)
