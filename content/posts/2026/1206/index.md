@@ -35,6 +35,10 @@ podcast:
 
 ## Editor's Words
 
+It has felt like summer in **Shanghai** this week. On Saturday, the temperature in the city center reached `25.2°C`, the warmest December day since records began and beating the old mark of `24.1°C` set on `December 16, 1921`, a record that had stood for `105 years`. I had to dig my T-shirts back out of the closet. It has been perfect weather for soccer and cycling, and a pleasant surprise for the many foreign visitors now arriving in **China** visa-free.
+
+Enjoy it while it lasts: a cold front is due on Monday, and temperatures are expected to drop by almost `10 degrees`.
+
 ## Tech
 
 ![Feng Ji](./wukong.jpg)
