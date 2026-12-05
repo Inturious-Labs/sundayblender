@@ -47,6 +47,8 @@ podcast:
 
 ## Math
 
+![P vs NP](./pvsnp.png)
+
 ## Lifestyle, Entertainment & Culture
 
 ## Sports
