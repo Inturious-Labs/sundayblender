@@ -85,6 +85,8 @@ On `December 6, 1998`, astronauts aboard the space shuttle **Endeavour** used th
 
 ## Funny
 
+![Original processor](./funny.jpg)
+
 ---
 
 ## Previous Issues
