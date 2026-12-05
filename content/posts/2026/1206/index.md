@@ -53,6 +53,8 @@ podcast:
 
 ## This Day in History
 
+![ISS](./iss.jpg)
+
 On `December 6, 1998`, astronauts aboard the space shuttle **Endeavour** used the shuttle's robotic arm to catch a Russian module called **Zarya**, which had been circling Earth for more than two weeks, and join it to an American module called **Unity** that they had carried up from **Florida** two days earlier. When the fittings would not line up at first, the crew let go of Zarya and tried again, and the two pieces, built on different continents, locked together. That pair became the first building block of the **International Space Station**. **Sergei Krikalev**, a Russian cosmonaut on that `1998` flight, returned in `November 2000` as one of the station's first three residents. People have lived aboard every day since. Today it is the largest structure ever built in space, longer than a football pitch and run by five space agencies from `15` countries. **NASA** plans to retire it around the end of `2030` by steering it into a remote stretch of the **Pacific Ocean**.
 
 ## Art of the Week
