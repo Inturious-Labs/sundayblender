@@ -79,6 +79,10 @@ On `December 6, 1998`, astronauts aboard the space shuttle **Endeavour** used th
 
 ## Art of the Week
 
+![Wu Guanzhong](./wu.jpg)
+
+**Wu Guanzhong** spent his career bringing the art of **China** and the West together. Born in `1919` in eastern China, he studied engineering before switching to painting at the art academy in **Hangzhou**. In `1947` he won a scholarship to **Paris**, where he was drawn to the work of **Cézanne** and **Van Gogh**. Back home, he was banned from painting for seven years starting in `1966` and later sent to the countryside to do hard labor. Wu painted mostly landscapes, such as the canal towns south of the **Yangtze River**, boiled down to a few lines, dots and patches of color in oil or Chinese ink. He compared his art to a kite: it could fly high toward abstraction, but the string tying it to real life must never break. In `1992` he became the first living Chinese artist to have a solo show at the **British Museum**. He also championed what he called **"abstract beauty,"** the idea that lines, colors and shapes can be beautiful on their own. Art historians rank him among the most important Chinese artists of the `20th century`, and his work captures a central struggle of that era: how to be modern without abandoning tradition.
+
 ## Funny
 
 ---
