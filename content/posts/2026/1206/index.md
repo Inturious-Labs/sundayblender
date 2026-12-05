@@ -41,6 +41,10 @@ podcast:
 
 **Feng Ji**, founder of the Chinese studio **Game Science** and creator of the hit game **Black Myth: Wukong**, published a long essay in late November called **"The Most Important Question in the Post-AI Era."** His question is how society should value people once AI is smarter than most humans at most kinds of work. In the past, he writes, when machines took over jobs done by hand, people moved on to jobs done with the mind. This time there may be no higher ground left, because AI picks up new skills far faster than people can train for them. He also expects AI to make entertainment even more winner-take-all. His example is **Grand Theft Auto VI**, which took in `$3.79 billion` on its first day, `November 19`, the biggest launch in entertainment history according to its maker, **Rockstar Games**. When AI makes good games and films far more plentiful, he argues, people's attention will not grow to match, so they will flock to famous names they already know. His proposal is to share the extra wealth AI creates equally among everyone, because AI learned what it knows from thousands of years of human work.
 
+![KDDI drone](./kddi.jpg)
+
+Japanese phone company **KDDI** wants a drone to be able to reach any spot in **Japan** within `10 minutes`. On `December 3` it launched a service that lets local governments and businesses order a drone flight on demand, much like booking a taxi. The drones wait in automatic docking stations at sites such as convenience stores and post offices, and KDDI pilots fly them remotely, take care of permits and send back video and photos. There are `37` stations in `11` prefectures so far, and KDDI plans about `1,000` nationwide by `2028`. From spring `2027`, its drones will also be able to connect directly to **Starlink** satellites, letting them keep flying over mountains and other areas with no phone signal. That matters for finding lost hikers, one of the main jobs KDDI has in mind, along with checking roads and bridges after disasters. In a test earlier this year, a single remote pilot flew `10` drones at once from stations across Japan.
+
 ## Global
 
 ## Economy & Finance
