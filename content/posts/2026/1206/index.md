@@ -63,6 +63,10 @@ Some puzzles are hard to solve but easy to check. Filling in a difficult **Sudok
 
 ## Sports
 
+![Alex Eala](./eala.jpg)
+
+**Alex Eala**, a `21-year-old` left-hander from the **Philippines**, started `2026` ranked around `50th` in the world and finished it at `No. 15`, the highest ranking ever reached by a Southeast Asian player. She first made headlines in `2022` by winning the **US Open** junior title. In `2026` her rise picked up speed on grass. She won a tournament in **Birmingham**, **England**, then reached the fourth round of **Wimbledon**, her best Grand Slam result yet. In August she won the **DC Open** in **Washington**, becoming the first Filipino to win a title on the **WTA Tour**, the top level of women's tennis. Filipino fans now fill the stands wherever she plays, and one rival said the crowd makes Eala one of the hardest players to face. Her season ended in the final of the **Hong Kong Open**, which she lost to American **Claire Liu**, and afterward she told the crowd, "This season has changed my life."
+
 ## This Day in History
 
 ![ISS](./iss.jpg)
