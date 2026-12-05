@@ -49,6 +49,8 @@ podcast:
 
 ![P vs NP](./pvsnp.jpg)
 
+Some puzzles are hard to solve but easy to check. Filling in a difficult **Sudoku** can take ages, yet checking a finished grid takes moments. Computer scientists use the label **P** for problems a computer can solve quickly and **NP** for problems whose answers a computer can check quickly. The question called **P versus NP** asks whether every problem that is quick to check is also quick to solve, if only someone found the right method. **Stephen Cook** posed it in `1971`, it is still unanswered, and the **Clay Mathematics Institute** offers `$1 million` for a proof either way. The answer matters for online safety, because the codes that protect bank accounts and passwords are easy to check but extremely hard to crack. If P equals NP, a fast way to crack them would exist. In late November, AI models from **Anthropic** and **OpenAI** each posted a proof of a closely related puzzle that had stumped mathematicians since `1979`. Anthropic's proof was found and written entirely by AI, then checked step by step by computer software, and no human mathematician has reviewed it yet.
+
 ## Lifestyle, Entertainment & Culture
 
 ## Sports
