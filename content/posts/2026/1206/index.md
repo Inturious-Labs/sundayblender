@@ -41,6 +41,10 @@ podcast:
 
 ## Economy & Finance
 
+![Nasdaq](./nasdaq.jpg)
+
+Starting the evening of `December 6`, the **Nasdaq** stock exchange in **New York** stays open `23` hours a day, five days a week, pausing for just one hour each evening. The main reason Nasdaq gives is that demand for shares in American companies keeps growing around the world. Until now, an investor in **Singapore** or **Shanghai** who wanted to buy **Apple** or **Nvidia** shares on Nasdaq during the working day found the market closed, because it was the middle of the night in New York. The new hours cover the working day across much of **Asia**. The other push comes from cryptocurrencies such as **Bitcoin**, which trade every hour of every day and have shown that investors want markets that never close. Rivals are moving too: **NYSE Arca**, part of the **New York Stock Exchange** group, switches to `23-hour` trading the same night. Nasdaq's chief executive describes the aim as an "always-on" market, and the exchange eventually wants to trade seven days a week.
+
 ## Nature & Environment
 
 ## Science
