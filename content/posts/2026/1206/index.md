@@ -71,6 +71,10 @@ Starting the evening of `December 6`, the **Nasdaq** stock exchange in **New Yor
 
 ## Nature & Environment
 
+![Bird egg](./egg.jpg)
+
+A bird's egg has two jobs that seem to clash: it must be strong enough to hold the weight of a parent sitting on it, yet weak enough for a chick to break out. Scientists at **Princeton University** and the **University of Pennsylvania** have worked out how it does both, in a study published on `December 2` in the journal **Nature**. Most of their tests used emu eggs, which are about the size of a softball. A thin, stretchy skin called the membrane lines the inside of the shell, with tiny bumps of calcium called mammillary cones attached to it. When something presses from outside, the cones help the membrane soak up the force, and the membrane can hold together even if the hard shell cracks. When a chick pecks from inside, the membrane tears easily and cracks run through the gaps between the cones. Across more than `60` species, from hummingbirds to ostriches, the cones make up about a third of the shell's thickness. The researchers say the same idea could inspire new materials, such as a medicine capsule that opens at a set time.
+
 ## Science
 
 ## Math
