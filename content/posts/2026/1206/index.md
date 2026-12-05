@@ -37,6 +37,10 @@ podcast:
 
 ## Tech
 
+![Feng Ji](./wukong.jpg)
+
+**Feng Ji**, founder of the Chinese studio **Game Science** and creator of the hit game **Black Myth: Wukong**, published a long essay in late November called **"The Most Important Question in the Post-AI Era."** His question is how society should value people once AI is smarter than most humans at most kinds of work. In the past, he writes, when machines took over jobs done by hand, people moved on to jobs done with the mind. This time there may be no higher ground left, because AI picks up new skills far faster than people can train for them. He also expects AI to make entertainment even more winner-take-all. His example is **Grand Theft Auto VI**, which took in `$3.79 billion` on its first day, `November 19`, the biggest launch in entertainment history according to its maker, **Rockstar Games**. When AI makes good games and films far more plentiful, he argues, people's attention will not grow to match, so they will flock to famous names they already know. His proposal is to share the extra wealth AI creates equally among everyone, because AI learned what it knows from thousands of years of human work.
+
 ## Global
 
 ## Economy & Finance
