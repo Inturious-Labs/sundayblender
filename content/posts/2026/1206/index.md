@@ -51,6 +51,10 @@ Japanese phone company **KDDI** wants a drone to be able to reach any spot in **
 
 A powerful storm dumped months' worth of rain on parts of **Southern California** in a matter of hours on `December 1`. **Thousand Oaks**, northwest of **Los Angeles**, recorded more than `10 inches` (about `26 centimeters`), and **Long Beach** and **Lancaster** set all-time records for rain in a single day. Even **Death Valley**, one of the driest places on Earth, had its third-wettest day on record. Rivers rose fast, roads disappeared under water and mud slid down hillsides, leading to water rescues, school closures and canceled flights. Officials ordered evacuations near the scars left by the huge wildfires of `January 2025`, where bare, burned slopes can send down fast-moving flows of mud and rock. At least one person died. **NASA** said the storm was unusual because the remains of an atmospheric river, a long band of moist air, met a low-pressure system that grew stronger over unusually warm ocean water near the coast. The state has declared an emergency in Los Angeles and **Ventura counties** to help pay for recovery, and more storms are forecast.
 
+![Yuyuan Road](./yuyuan.jpg)
+
+**Yuyuan Road** in **Shanghai** has been named one of the `28` coolest streets in the world for `2026` by **Time Out**, the **London**-based city guide. It came in at `No. 21` and was the only street from mainland **China** on the list, which was topped by **Song Wat Road** in **Bangkok**. Time Out's editors say a cool street is one where locals actually want to spend their time, with independent shops, good food and a character found nowhere else. Yuyuan Road, not to be confused with the famous **Yu Garden** tourist site, is more than a century old and shaded by plane trees. Grand old garden villas with hidden histories now sit beside small boutiques and specialty coffee shops. It is also one of `64` Shanghai roads the city has protected from ever being widened. Earlier this year, Time Out also ranked **Changning**, the district the road runs through, as the world's `26th` coolest neighborhood.
+
 ## Economy & Finance
 
 ![Nasdaq](./nasdaq.jpg)
