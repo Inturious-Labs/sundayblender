@@ -47,6 +47,10 @@ Japanese phone company **KDDI** wants a drone to be able to reach any spot in **
 
 ## Global
 
+![California storm](./storm.jpg)
+
+A powerful storm dumped months' worth of rain on parts of **Southern California** in a matter of hours on `December 1`. **Thousand Oaks**, northwest of **Los Angeles**, recorded more than `10 inches` (about `26 centimeters`), and **Long Beach** and **Lancaster** set all-time records for rain in a single day. Even **Death Valley**, one of the driest places on Earth, had its third-wettest day on record. Rivers rose fast, roads disappeared under water and mud slid down hillsides, leading to water rescues, school closures and canceled flights. Officials ordered evacuations near the scars left by the huge wildfires of `January 2025`, where bare, burned slopes can send down fast-moving flows of mud and rock. At least one person died. **NASA** said the storm was unusual because the remains of an atmospheric river, a long band of moist air, met a low-pressure system that grew stronger over unusually warm ocean water near the coast. The state has declared an emergency in Los Angeles and **Ventura counties** to help pay for recovery, and more storms are forecast.
+
 ## Economy & Finance
 
 ![Nasdaq](./nasdaq.jpg)
