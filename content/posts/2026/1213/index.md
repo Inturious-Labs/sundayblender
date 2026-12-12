@@ -63,6 +63,10 @@ A truck fire inside a highway tunnel in **Fujian province**, in southeastern **C
 
 ## Math
 
+![Elliptic curve primer](./ecc-primer.jpg)
+
+An **elliptic curve** is the graph of an equation like `y² = x³ + 7`, the one **Bitcoin** uses, and despite its name it looks nothing like an ellipse. It is a smooth curve that bulges out on the left, sweeps off to the right and is a perfect mirror image above and below the horizontal axis. Mathematicians invented an odd way to "add" two points on it: draw a straight line through them, find the third spot where the line hits the curve, then flip that spot to the other side of the axis. To add a point to itself, use the line that just grazes the curve there. Now take a starting point everyone knows and add it to itself a secret number of times, where the secret can be up to `78` digits long. A shortcut called **double and add** gets a computer there in a few hundred moves. Going backward is the hard part. Given only the starting point and where it landed, nobody knows a fast way to work out how many hops were made. The secret number is a **private key**, and the landing point is the **public key** anyone can see.
+
 ## Lifestyle, Entertainment & Culture
 
 ## Sports
