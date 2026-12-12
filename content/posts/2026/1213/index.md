@@ -81,7 +81,7 @@ An **elliptic curve** is the graph of an equation like `y² = x³ + 7`, the one 
 
 ## Lifestyle, Entertainment & Culture
 
-![Grand Theft Auto VI at The Game Awards](./gta6-game-awards.jpg)
+![Grand Theft Auto VI cast at The Game Awards](./gta6-game-awards-hires.jpg)
 
 **Grand Theft Auto VI** won **Game of the Year** at **The Game Awards** on `December 10` in **Los Angeles**, three weeks after it came out on `November 19`. **Rockstar Games**' blockbuster, set in **Leonida**, a made-up version of **Florida**, beat five other finalists for the top prize, including **Resident Evil Requiem** and **Phantom Blade Zero** from Chinese studio **S-Game**. It won eight of the nine awards it was up for, among them best game direction, best story, best music and the fan-voted **Players' Voice**. The only one it lost was best art direction, which went to **Nintendo**'s **Switch 2** version of **The Legend of Zelda: Ocarina of Time**. Only one game had won both Game of the Year and the fan vote before: **Baldur's Gate 3** in `2023`. Grand Theft Auto VI had also been named most anticipated game at both the `2024` and `2025` shows, which brings its total to `10` Game Awards, the most of any game in the event's history and one more than last year's winner, **Clair Obscur: Expedition 33**.
 
