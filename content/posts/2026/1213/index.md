@@ -113,7 +113,7 @@ The **Boston Celtics** won the **NBA Cup** for the first time, beating the **San
 
 ## This Day in History
 
-![Mount Wilson Observatory dome against snowy mountains](./mt-wilson-day.jpg)
+![Mount Wilson Observatory telescope domes](./mt-wilson-domes.jpg)
 
 On `December 13, 1920`, astronomers at **Mount Wilson Observatory** in **California** measured the size of a star other than the **Sun** for the first time. Stars are so far away that even the biggest telescopes show them as tiny points of light, so the team, led by physicist **Albert Michelson**, fixed a `6-meter` beam carrying mirrors to the front of the observatory's giant telescope. By combining the starlight caught at both ends of the beam, they could work out how wide their target looked in the sky. They chose **Betelgeuse**, the bright red star at **Orion**'s shoulder, and found it was about `300` times wider than the Sun. Placed where the Sun is, it would stretch out to roughly the orbit of **Mars**. Betelgeuse has stayed in the news since. In late `2019` it lost more than two-thirds of its brightness, which scientists traced to a giant cloud of dust it had thrown off. In `2025`, astronomers spotted a small companion star circling it and named it **Siwarha**, Arabic for "her bracelet." Earlier this year, the **Hubble Space Telescope** found the trail of gas Siwarha leaves as it plows through Betelgeuse's outer layers, confirming the companion is real.
 
