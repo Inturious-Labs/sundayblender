@@ -47,6 +47,10 @@ podcast:
 
 ## Global
 
+![Rescue workers inside the Jikeng tunnel](./fujian-tunnel-fire.jpg)
+
+A truck fire inside a highway tunnel in **Fujian province**, in southeastern **China**, killed `26` people around midnight between `December 4` and `5`. One of the truck's tires caught fire in the **Jikeng tunnel** near the city of **Fuding**, and state media reported that the driver unhooked the burning trailer and drove the front of the truck out, leaving the trailer behind. Thick smoke filled the tunnel and trapped `58` vehicles. People in `57` of them got out safely, but all `26` victims were passengers on a single bus, most killed by smoke rather than flames. The bus had stopped just `65 meters` from the nearest emergency exit door. China's **National Fire and Rescue Administration** says that if a tunnel fire is too big to put out and you can't drive out, leave the vehicle at once, with the key inside and the doors not shut, so rescuers can move it. Cover your nose and mouth with a wet cloth, walk into the wind, away from where the smoke is blowing, and follow the signs to the nearest exit door in the tunnel wall.
+
 ## Economy & Finance
 
 ## Nature & Environment
