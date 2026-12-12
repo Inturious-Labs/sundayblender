@@ -1,12 +1,12 @@
 ---
-title: Title Placeholder
+title: The Day the Music Died
 date: 2026-12-13
 issue: 74
-slug: title-placeholder-1213
-description: Description placeholder - brief summary of this issue
+slug: the-day-the-music-died
+description: "Don McLean dies at 81, giving issue 74 its 'the day the music died' theme, plus AI bans, Blue Origin funding, Celtics and Slavia wins, and Muqi's art."
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
-featured_image_alt: "Hero image alt text placeholder"
+featured_image_alt: "Don McLean singing with a guitar"
 images: ["hero.jpg"]
 draft: true
 enable_rapport: true
