@@ -51,6 +51,10 @@ podcast:
 
 ## Sports
 
+![Runners at the Shanghai Marathon](./shanghai-marathon.jpg)
+
+**Uganda**'s **Joshua Cheptegei** won the **Shanghai Marathon** on Sunday, `December 6`, finishing in `2 hours and 7 minutes` for the first marathon victory of his career. Cheptegei is a double Olympic champion on the track, at `5,000` and `10,000 meters`, but his four earlier marathons had ended without a win, with fifth place his best. He pulled away from the leaders after `30 kilometers` and finished more than a minute ahead of **Eritrea**'s **Samsom Amare**. **Kenya**'s **Joyce Chepkemoi Tele** won the women's race, while defending champion **Brigid Kosgei** dropped out halfway. Temperatures reached `27°C` with humidity up to `95%`, far too warm for fast times. **China**'s **He Jie** came fifth, earning a place at the **2028 Los Angeles Olympics**. The race, held for the `30th` time this year, drew more than `380,000` applications for `30,000` spots. It was also Shanghai's final test to join the **World Marathon Majors**, the sport's top series of races, which includes **Boston**, **London** and **Tokyo**. If approved, Shanghai could become the ninth Major as early as `2027`.
+
 ## This Day in History
 
 ![Mount Wilson Observatory dome against snowy mountains](./mt-wilson-day.jpg)
