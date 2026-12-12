@@ -37,6 +37,10 @@ podcast:
 
 ## Tech
 
+![Claude logo surrounded by numbers](./claude-encryption.jpg)
+
+**Anthropic**, the company behind the AI assistant **Claude**, has banned people from using Claude to invent new ways of breaking the encryption that protects bank accounts, emails and messages online. Encryption scrambles information so only the right person can read it, and its safety rests on math problems that are extremely hard to solve. Earlier this month, unreleased AI models from both Anthropic and **OpenAI** found weaknesses in some of that math, though the companies said there was no immediate danger. The new rule began on `December 8` and applies to everyone, even the security experts Anthropic has checked and trusted. Fixing and building encryption is still allowed, and Anthropic expects the rule to touch fewer than `6 in every 100,000 sessions` on its top model. Many cryptographers object. More than `100` signed an open letter on `December 11` saying such limits make it harder for researchers to find new weak spots. Some called the move undemocratic, warning that it could leave the most powerful research tools in the hands of a few private companies and governments. Anthropic admits its filters may also block some harmless math research, such as number theory, until they are fine-tuned.
+
 ## Global
 
 ## Economy & Finance
