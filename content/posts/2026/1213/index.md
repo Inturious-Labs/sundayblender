@@ -113,7 +113,7 @@ On `December 13, 1920`, astronomers at **Mount Wilson Observatory** in **Califor
 
 “Did A.I. wipe these suckers out, too?”
 
-*This is a cartoon by E. S. Glenn and Colin Nissan from the New Yorker magazine.*
+*E. S. Glenn and Colin Nissan from the New Yorker magazine.*
 
 ---
 
