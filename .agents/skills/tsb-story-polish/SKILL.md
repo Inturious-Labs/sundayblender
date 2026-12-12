@@ -27,6 +27,10 @@ Turn a raw narration of one Sunday Blender story into the house Markdown format.
 
 Do not use it to research facts, rewrite the story's meaning, or produce Red Note drafts.
 
+## Content policy
+
+Sunday Blender excludes gay/LGBT-related content. If a narration contains such passages or a story centers on them, omit them or flag them to Herbert; do not polish or publish them. The Dec 13, 2026 Observer children's-books story was edited to remove Heartstopper Volume 6 for this reason.
+
 ## Input and output
 
 Input: raw narration text, one story or one story section. Preserve facts and wording.
