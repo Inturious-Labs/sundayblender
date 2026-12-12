@@ -49,6 +49,10 @@ podcast:
 
 **Kodak** is going back to making microfilm, the rolls of plastic film that store tiny photographs of documents, which are read by shining light through them onto a magnifying screen. The American company announced on `December 8` that its new microfilm will go on sale worldwide in `2027` and is made to last `500 years` if it is processed and stored properly. Kodak helped invent large-scale microfilm nearly `100 years` ago, and libraries, universities and governments have long used it to keep newspapers and official records. Kodak itself stopped making it a few years ago, and the last other big maker quit in `2025`, leaving users to rely on stockpiles. The film is coming back because of worries about digital storage: computer files need electricity, software updates and new equipment every few years, and they can be wiped out or changed by hackers. Microfilm needs none of that and cannot be altered from a distance. Kodak says digital files are still better for quick searching, so the plan is for archives to keep both, with film as the backup.
 
+![Tidal logo on a phone](./tidal-ai-ban.jpg)
+
+**Tidal**, a music streaming service, began deleting every song it judges to be made entirely by artificial intelligence on `December 9`, and expects to remove about `29 million` tracks by early `2027`. The company says AI songs had been pouring in: `43%` of the tracks sent to it over the previous three months were flagged as fully AI-made, and it now expects to turn away `80,000` to `85,000` of them every day. Almost nobody was listening, as `96%` of the AI songs on Tidal got zero plays. Back in July, Tidal started putting an "AI" badge on such tracks and stopped paying money for them, but its head of music said that was not enough. The ban also targets fake songs that copy the names or voices of real artists. Songs in which people used AI only as a helper, while still writing or performing the music themselves, are still allowed. Tidal is the first major subscription streaming service to ban fully AI-made music outright.
+
 ## Global
 
 ![Rescue workers inside the Jikeng tunnel](./fujian-tunnel-fire.jpg)
