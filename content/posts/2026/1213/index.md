@@ -67,6 +67,10 @@ A truck fire inside a highway tunnel in **Fujian province**, in southeastern **C
 
 ## Nature & Environment
 
+![A squirrel leaping toward a baby owl](./wildlife-comedy.jpg)
+
+A squirrel launching itself at a wide-eyed baby owl won the **Nikon Comedy Wildlife Awards**, announced in **London** on `December 8`. American photographer **Kevin Lohman** had been watching great horned owls in a park in **Santa Cruz**, **California**, for about nine years when a squirrel sprang from a nearby branch toward a seven-week-old owlet perched in a pine tree. The squirrel knocked the owlet off its perch and into the grass below, but the young owl was unhurt, and the same squirrel tried the move three times that morning. Lohman called his photo **"Are You Kidding Me!"** and beat more than `10,000` entries from `112` countries to win a week-long safari in **Kenya**. The prize for photographers aged `16` and under went to **Phiané Oosthuizen** of **South Africa** for **"Playing Dress-Up,"** which shows a southern double-collared sunbird with a flower petal stuck on its beak. Started in `2015`, the competition uses funny animal pictures to draw attention to protecting wildlife.
+
 ## Science
 
 ![Carina Nebula from the Nancy Grace Roman Space Telescope](./roman-carina.jpg)
