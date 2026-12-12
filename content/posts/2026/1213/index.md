@@ -135,6 +135,8 @@ On `December 13, 1920`, astronomers at **Mount Wilson Observatory** in **Califor
 
 **Six persimmons**, painted in plain black ink and floating on an empty sheet of paper, make up one of the most famous paintings in **Japan**, yet the man who painted them was largely ignored in his own country. **Muqi** was a Chinese Buddhist monk from **Sichuan** who worked near **Hangzhou** in the `13th century`, painting fruit, birds, monkeys and misty landscapes with a few quick strokes and a lot of blank space. Chinese art circles at the time prized careful, detailed painting that followed the methods of the old masters, and critics called his work crude, fit only for hanging in monks' rooms. Japanese monks who studied in **China** carried his scrolls home, where shoguns collected them, and **Zen** monks and tea masters came to treasure exactly what the Chinese critics disliked: the simple, rough, imperfect beauty that Japan later named **wabi-sabi**. Japan came to call him "the great benefactor of Japanese painting," and today he is counted among the greatest Zen painters in history. **Nobel Prize**-winning novelist **Yasunari Kawabata** said Japan held Muqi above all others, and **Isao Takahata** of **Studio Ghibli** said he borrowed Muqi's empty space for his animated film **"The Tale of the Princess Kaguya."**
 
+*curated by [Yuxin](https://workorart.com), Berlin*
+
 ## Funny
 
 ![A man and a child stand in front of a dinosaur skeleton](./ny-ai-dinosaur.jpg)
