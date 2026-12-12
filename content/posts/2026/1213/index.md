@@ -103,7 +103,7 @@ An **elliptic curve** is the graph of an equation like `y² = x³ + 7`, the one 
 
 ![Covers of Mermaid of the Deep and Dogs and Bears](./observer-books-mermaid-dogs.jpg)
 
-**The Observer**, a British Sunday newspaper, has picked its best children's books of `2026`, sorted into picture books, chapter books and books for teenagers. Among the picture books is **"Mermaid of the Deep"** by **Leisa Stewart-Sharpe**, illustrated by **Khoa Le**, which tells the true story of the American ocean scientist **Sylvia Earle**, the first person to walk freely on the deep ocean floor. Another pick is **"Dogs and Bears"**, the first children's book by the British novelist **Max Porter**, illustrated by the French artist **Dorothée de Monfreid**, in which an endless brawl between dogs and bears is interrupted when squid start raining from the sky.
+**The Observer**, a British Sunday newspaper, has picked its best children's books of `2026`, sorted into picture books, chapter books and books for teenagers. Among the picture books is **"Mermaid of the Deep"** by **Leisa Stewart-Sharpe**, illustrated by **Khoa Le**, which tells the true story of the American ocean scientist **Sylvia Earle**. As a girl, Earle fell in love with the sea, and she grew up to become the first person to walk freely on the deep ocean floor. Another pick is **"Dogs and Bears"**, the first children's book by the British novelist **Max Porter**, whose novel **"Shy"** topped the **Sunday Times** bestseller list. It is illustrated by the French artist **Dorothée de Monfreid**. In Porter's story, the dogs and the bears have been brawling for so long that nobody remembers why, until squid start raining from the sky and change things between them forever.
 
 ## Sports
 
