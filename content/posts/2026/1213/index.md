@@ -53,6 +53,10 @@ A truck fire inside a highway tunnel in **Fujian province**, in southeastern **C
 
 ## Economy & Finance
 
+![Blue Origin's New Glenn rocket on the launch pad](./blue-origin-new-glenn.jpg)
+
+**Blue Origin**, the rocket company **Jeff Bezos** founded in `2000`, has taken money from outside investors for the first time. On `December 7` it announced it had raised more than `$10 billion` in a deal that values the whole company at more than `$140 billion`, about the same as the aerospace giant **Lockheed Martin**. For `26 years`, Bezos paid for Blue Origin largely on his own, mostly by selling his shares in **Amazon**, the online store he also founded. The new round was led by Bezos and the investment firm **Coatue**, and Amazon, chipmaker **Nvidia** and **ChatGPT** maker **OpenAI** all bought in. Blue Origin says the money will pay for more launches of its giant **New Glenn** rocket, a planned satellite internet network called **TeraWave**, and **Project Sunrise**, an idea for putting data centers in orbit. Blue Origin still trails its main rival by a wide margin: **Elon Musk**'s **SpaceX**, now a public company, is worth about `$1.8 trillion`, roughly `13` times as much.
+
 ## Nature & Environment
 
 ## Science
