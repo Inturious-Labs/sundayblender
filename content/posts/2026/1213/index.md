@@ -45,6 +45,10 @@ podcast:
 
 ## Science
 
+![Carina Nebula from the Nancy Grace Roman Space Telescope](./roman-carina.jpg)
+
+**NASA** released the first seven images from its **Nancy Grace Roman Space Telescope** on `December 7`, and their biggest message is about speed. Roman's main mirror is the same size as **Hubble**'s, but its camera takes in a patch of sky `100` times larger in each shot, so it can survey the sky more than `1,000` times faster with the same sharpness. The largest image, stitched together from `28` shots, shows about `300 million` stars packed around the center of our **Milky Way** galaxy. Another covers a long stretch of the **Large Magellanic Cloud**, a small neighboring galaxy, in about `24 hours`, a job that older telescopes would have needed years to finish. Roman also tested an instrument that cancels out a star's glare, fading a nearby star until it all but vanished. The same trick will later be used to photograph planets circling other stars, which are normally lost in their star's light. Roman launched on `August 30` and starts its main science work in early January, searching for clues about **dark matter** and **dark energy**, the invisible ingredients that make up most of the universe.
+
 ## Math
 
 ## Lifestyle, Entertainment & Culture
