@@ -107,9 +107,9 @@ On `December 13, 1920`, astronomers at **Mount Wilson Observatory** in **Califor
 
 ![A man and a child stand in front of a dinosaur skeleton](./ny-ai-dinosaur.jpg)
 
-*This is a cartoon by E. S. Glenn and Colin Nissan from the New Yorker magazine.*
-
 “Did A.I. wipe these suckers out, too?”
+
+*This is a cartoon by E. S. Glenn and Colin Nissan from the New Yorker magazine.*
 
 ---
 
