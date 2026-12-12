@@ -11,21 +11,21 @@ images: ["hero.jpg"]
 draft: true
 enable_rapport: true
 podcast:
-  enabled: false
+  enabled: true
   file: "2026-12-13-podcast.mp3"
-  duration: 0
-  filesize: 0
+  duration: 1443
+  filesize: 17651796
   shownotes: |
-    In issue #74 (2026-12-13): Description placeholder - brief summary of this issue
-
+    In the issue of Dec 13: Don McLean dies at 81, giving issue 74 its 'the day the music died' theme, plus AI bans, Blue Origin funding, Celtics and Slavia wins, and Muqi's art.
+    
     📖 Read the full newsletter article with pictures, comments, and likes:
-    https://weekly.sundayblender.com/p/title-placeholder-1213/
-
+    https://weekly.sundayblender.com/p/the-day-the-music-died/
+    
     The Sunday Blender is a weekly newsletter that reports top trending news around the world. It's made for curious English-speaking kids aged 8~15 who aspire for a bigger world and nurture a life-long habit of reading. Every new issue is delivered to your email inbox on Saturday. Each issue comes with 20~25 stories. Each story has no more than 100 words, in plain English with a picture. These stories cover Technology, Global, Economy & Finance, Nature & Environment, Science, Lifestyle & Culture, Sports, History, Art, and Comedy. It's about 10~15 minutes of reading time.
-
+    
     📧 Subscribe to The Sunday Blender newsletter with email:
     https://weekly.sundayblender.com
-
+    
     🎧 Listen on:
     • Apple Podcasts: https://podcasts.apple.com/us/podcast/the-sunday-blender-podcast/id1853996806
     • Spotify: https://open.spotify.com/show/0p6Boxgcyy9eJzdBQlu4CG
