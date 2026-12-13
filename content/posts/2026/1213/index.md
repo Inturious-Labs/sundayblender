@@ -37,8 +37,6 @@ podcast:
 
 This issue `74` of the **Sunday Blender** has the longest reading time by far at almost `17 minutes`. Composing the issue with the help of **Pi agent** powered by a locally deployed **DeepSeek-v4.1-flash** model liberated me from the laborious job of manually editing the raw Markdown and image files. Editing the stories and sharpening their angles became a truly fun job.
 
-The column **Art of the Week** is curated by my good friend **[Yuxin](https://workorart.com)**, a mathematician-turned-painter living near **Berlin**, **Germany**. Yuxin spent quality time in recent weeks wandering through museums and art galleries in **Shanghai**. She always has exquisite taste. Discovering **Muqi** and his impact on Japanese culture was quite a pleasant surprise.
-
 This week saw the departure of **Don McLean**, who left us **"Vincent"** and **"American Pie"**. I was in college in `1995` when **Oasis** released their second album **"(What’s the Story) Morning Glory"** and **The Smashing Pumpkins** released their **Mellon Collie and the Infinite Sadness**. Many years later, I realized that was probably the last glory days of rock music, and in many ways the world was headed into a different phase after the loss of innocence and pure exuberance. It was a similar sentiment to the `13-year-old` McLean when he read the news of **Buddy Holly** on `February 3, 1959`, which later prompted him to pen the iconic lyric: **"the day the music died"**.
 
 ## Tech
@@ -137,11 +135,9 @@ On `December 13, 1920`, astronomers at **Mount Wilson Observatory** in **Califor
 
 ## Art of the Week
 
-![Muqi's Six Persimmons](./muqi-six-persimmons.jpg)
+![Muxi's Six Persimmons](./muqi-six-persimmons.jpg)
 
-**Six persimmons**, painted in plain black ink and floating on an empty sheet of paper, make up one of the most famous paintings in **Japan**, yet the man who painted them was largely ignored in his own country. **Muqi** was a Chinese Buddhist monk from **Sichuan** who worked near **Hangzhou** in the `13th century`, painting fruit, birds, monkeys and misty landscapes with a few quick strokes and a lot of blank space. Chinese art circles at the time prized careful, detailed painting that followed the methods of the old masters, and critics called his work crude, fit only for hanging in monks' rooms. Japanese monks who studied in **China** carried his scrolls home, where shoguns collected them, and **Zen** monks and tea masters came to treasure exactly what the Chinese critics disliked: the simple, rough, imperfect beauty that Japan later named **wabi-sabi**. Japan came to call him "the great benefactor of Japanese painting," and today he is counted among the greatest Zen painters in history. **Nobel Prize**-winning novelist **Yasunari Kawabata** said Japan held Muqi above all others, and **Isao Takahata** of **Studio Ghibli** said he borrowed Muqi's empty space for his animated film **"The Tale of the Princess Kaguya."**
-
-*&#45;&#45; curated by [Yuxin](https://workorart.com), Berlin*
+**Six persimmons**, painted in plain black ink and floating on an empty sheet of paper, make up one of the most famous paintings in **Japan**. **Muxi** was a Chinese Buddhist monk from **Sichuan** who worked near **Hangzhou** in the `13th century`, painting fruit, birds, monkeys and misty landscapes with a few quick strokes and a lot of blank space. Chinese art circles at the time prized careful, detailed painting that followed the methods of the old masters, and critics called his work crude, fit only for hanging in monks' rooms. Japanese monks who studied in **China** carried his scrolls home, where shoguns collected them, and **Zen** monks and tea masters came to treasure exactly what the Chinese critics disliked at that time: the simple, rough, imperfect beauty that Japan later named **wabi-sabi**. Japan came to call him "the great benefactor of Japanese painting," and today he is counted among the greatest Zen painters in history. **Nobel Prize**-winning novelist **Yasunari Kawabata** said Japan held Muxi above all others, and **Isao Takahata** of **Studio Ghibli** said he borrowed Muxi's empty space for his animated film **"The Tale of the Princess Kaguya."**
 
 ## Funny
 
