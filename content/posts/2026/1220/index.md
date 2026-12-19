@@ -6,7 +6,7 @@ slug: when-heroes-go-too-far-dunesday-is-here
 description: "Both Doctor Doom and Paul Atreides wanted to save the world. They did, and out of its ashes rose a far more menacing one. Hey Dario, listen up!"
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
-featured_image_alt: "Hero image alt text placeholder"
+featured_image_alt: "Paul Atreides and Doctor Doom facing each other against a bright sun"
 images: ["hero.jpg"]
 draft: true
 enable_rapport: true
