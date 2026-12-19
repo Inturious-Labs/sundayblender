@@ -8,24 +8,24 @@ keywords: ["news for kids", "kids news", "children's news", "news for teens", "k
 featured_image: "hero.jpg"
 featured_image_alt: "Paul Atreides and Doctor Doom facing each other against a bright sun"
 images: ["hero.jpg"]
-draft: true
+draft: false
 enable_rapport: true
 podcast:
-  enabled: false
+  enabled: true
   file: "2026-12-20-podcast.mp3"
-  duration: 0
-  filesize: 0
+  duration: 755
+  filesize: 9303289
   shownotes: |
-    In issue #75 (2026-12-20): Both Doctor Doom and Paul Atreides wanted to save the world. They did, and out of its ashes rose a far more menacing one. Hey Dario, listen up!
-
+    In the issue of Dec 20: Both Doctor Doom and Paul Atreides wanted to save the world. They did, and out of its ashes rose a far more menacing one. Hey Dario, listen up!
+    
     📖 Read the full newsletter article with pictures, comments, and likes:
     https://weekly.sundayblender.com/p/when-heroes-go-too-far-dunesday-is-here/
-
+    
     The Sunday Blender is a weekly newsletter that reports top trending news around the world. It's made for curious English-speaking kids aged 8~15 who aspire for a bigger world and nurture a life-long habit of reading. Every new issue is delivered to your email inbox on Saturday. Each issue comes with 20~25 stories. Each story has no more than 100 words, in plain English with a picture. These stories cover Technology, Global, Economy & Finance, Nature & Environment, Science, Lifestyle & Culture, Sports, History, Art, and Comedy. It's about 10~15 minutes of reading time.
-
+    
     📧 Subscribe to The Sunday Blender newsletter with email:
     https://weekly.sundayblender.com
-
+    
     🎧 Listen on:
     • Apple Podcasts: https://podcasts.apple.com/us/podcast/the-sunday-blender-podcast/id1853996806
     • Spotify: https://open.spotify.com/show/0p6Boxgcyy9eJzdBQlu4CG
