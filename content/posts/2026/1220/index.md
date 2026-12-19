@@ -97,6 +97,12 @@ On `December 20, 1812`, two German brothers in their twenties, **Jacob and Wilhe
 
 ## Funny
 
+![Two men in costume outside a movie theater, one holding a bucket of popcorn](./ny-chalamet-doomday.jpg)
+
+“I’m either R.D.J. in ‘Doomsday’ or Chalamet in ‘Dune,’ whichever screening I can sneak into first.”
+
+*&#45;&#45; Evan Lian from the New Yorker magazine.*
+
 ---
 
 ## Previous Issues
