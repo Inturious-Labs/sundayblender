@@ -37,6 +37,10 @@ podcast:
 
 ## Tech
 
+![A Maserati sports car on display in orange and teal lighting](./maserati-huawei-jac.jpg)
+
+**Maserati**, the Italian maker of luxury sports cars, sold more than `14,000` cars in **China** in `2017`. In `2025`, it sold fewer than `1,500`. Worldwide, its sales fell by about `30%` last year, to `7,900` cars. To turn things around, Maserati is teaming up with Chinese technology company **Huawei** and carmaker **JAC** to build electric cars, a plan it announced on `December 10`. Maserati will lead the design and tune how the cars feel to drive. JAC brings its experience in building electric cars, and Huawei's side will supply software and smart driving technology. Maserati's parent company, **Stellantis**, expects the partnerships to cut the money it needs to invest in the brand by half. In mainland China, the new electric cars will not carry the Maserati name. They are set to be sold under **Maextro**, the luxury brand Huawei and JAC already run together. Other European carmakers are also turning to China for technology: **Volkswagen** is developing electric cars with **Xpeng**, and **Audi** uses Huawei technology in cars it sells in China. For Huawei, which does not build cars itself, working with Maserati could open a door to luxury car buyers in other countries.
+
 ## Global
 
 ![Punch, a young Japanese macaque, beside his stuffed orangutan](./punch.jpg)
