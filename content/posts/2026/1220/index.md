@@ -57,6 +57,10 @@ podcast:
 
 ## This Day in History
 
+![Jacob and Wilhelm Grimm portrait](./grimm.jpg)
+
+On `December 20, 1812`, two German brothers in their twenties, **Jacob and Wilhelm Grimm**, published the first volume of **Children's and Household Tales**, now better known as **Grimms' Fairy Tales**. The `86` stories in it included **Rapunzel**, **Hansel and Gretel**, and **Snow White**. The brothers did not make them up. They were scholars who wanted to save old folk tales, and they gathered them from people who told them aloud and from older books. Despite the title, the first edition was not really meant for children. It had scholarly notes, and some of the tales were brutal. In the original Snow White, the person who wants the girl dead is her own mother, and it is also a mother who wants Hansel and Gretel left in the forest. After critics said the book was unsuitable for children, the Grimms kept rewriting it, and both women became stepmothers. The seventh and final edition came out in `1857`, with more than `200` stories. That is the version most people know today. The tales have since been translated into more than `160` languages, and the brothers' own copies, with their handwritten notes, are on **UNESCO**'s **Memory of the World** list.
+
 ## Art of the Week
 
 ## Funny
