@@ -35,6 +35,12 @@ podcast:
 
 ## Editor's Words
 
+Most movie watchers will find it hard to grasp the convoluted plot of **Avengers: Doomsday** and **Dune: Part Three**, because their cinematic versions are too short to explain the full arcs of their main protagonists, their backstories, and their motivations, etc.
+
+It’s quite simple. Both tried to save the world. They kind of did, in a brutal way at the cost of many lives, but a new empire rose from the relic of the old world that is far more horrible. In the end, both lost control to their own creation. The boy who wants to slay the dragon inevitably becomes the dragon himself.
+
+To all the AI bros and nerds out there, you should take note.
+
 ## Tech
 
 ![A Maserati sports car on display in orange and teal lighting](./maserati-huawei-jac.jpg)
