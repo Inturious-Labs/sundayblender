@@ -59,6 +59,10 @@ podcast:
 
 ## Math
 
+![Illustration of the river crossing puzzle with a farmer, wolf, goat, cabbage, and boat](./river-crossing-puzzle.jpg)
+
+A farmer needs to take a wolf, a goat and a cabbage across a river. His boat is tiny, so he can carry only one of them with him at a time, and he is the only one who can row. If he leaves the wolf alone with the goat, the wolf will eat the goat. If he leaves the goat alone with the cabbage, the goat will eat the cabbage. The wolf, luckily, has no interest in vegetables. The farmer can cross the river as many times as he likes, and he can carry something in either direction or row with an empty boat. How can he get all three to the other side with nothing eaten?
+
 ## Lifestyle, Entertainment & Culture
 
 ![Two runners wearing Asics running shoes on a rooftop](./strava-running-shoes.jpg)
