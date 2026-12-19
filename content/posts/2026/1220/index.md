@@ -39,6 +39,10 @@ podcast:
 
 ## Global
 
+![Punch, a young Japanese macaque, beside his stuffed orangutan](./punch.jpg)
+
+**Punch**, a young Japanese macaque whose friendship with a stuffed toy made him famous around the world, died on `December 11` at **Ichikawa City Zoo**, near **Tokyo**. He was `16 months old`. Punch was born at the zoo in `July 2025`, and his mother abandoned him soon afterward. Two zookeepers raised him by hand and gave him an orange stuffed orangutan from **IKEA**, which he treated like a mother, dragging it around and curling up beside it to sleep. In January, he moved in with the zoo's troop of about `60` macaques. Videos of him clinging to his toy after other monkeys pushed him away spread online, and in February the zoo had twice as many visitors as a year earlier. By March, Punch was playing with other monkeys and holding the toy less. He stopped eating properly on `December 9`, and vets found a parasite in his gut, but treatment did not save him. The zoo is still investigating the exact cause of his death. On `December 12`, hundreds of people lined up to leave flowers, apples and bananas beside his photos. Staff had placed the stuffed orangutan next to his body.
+
 ## Economy & Finance
 
 ## Nature & Environment
