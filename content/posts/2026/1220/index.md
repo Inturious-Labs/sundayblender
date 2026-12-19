@@ -63,6 +63,14 @@ podcast:
 
 ## Nature & Environment
 
+![A Yangtze finless porpoise swimming in blue water](./yangtze-porpoise.jpg)
+
+Scientists have counted `76` Yangtze finless porpoises, including `10` newborn calves, in a protected bend of the old **Yangtze River** in **China**'s **Hubei province**. Known in China as the **"smiling angel"** for the curve of its mouth, it is the only porpoise in the world that lives in fresh water. It also tells people how the river is doing. The porpoise is at the top of the Yangtze's food chain, so when its numbers rise, it is a sign that the fish and water below it are healthier too. By `2017`, only `1,012` were left in the wild, and the species is still critically endangered. Much of the work to save it happened in Hubei. The Yangtze has changed course there over time, leaving behind curved lakes with no ships to disturb them. Scientists moved the first five porpoises into one in `1990`. In the province's capital, **Wuhan**, researchers raised **Taotao**, the first Yangtze finless porpoise born in human care. The **Chinese government** banned fishing in the Yangtze for `10 years` from `2021`, and by `2025` the wild population had grown to `1,426`. Taotao still lives in Wuhan. He turned `21` in July and is the father of four.
+
+![Visitors standing on a boardwalk beside Lake Manly reflecting mountains in Death Valley](./death-valley-lake.jpg)
+
+One of the driest places on Earth has a lake right now. **Death Valley**, a desert in **California**, normally gets about five centimeters of rain in a whole year. On `December 1` and `2`, a single storm dropped `4.4 centimeters`. The ground there is so hard and dry that it soaks up very little water, so the rain ran downhill to the lowest point in **North America**, a salt flat `86 meters` below sea level called **Badwater Basin**. It collected there and formed **Lake Manly**, which is only ankle-deep but wide enough to reflect the mountains around it like a mirror. Visitors can walk up to it, but boats are not allowed. The lake will not last long. The sun and wind are slowly drying it up, and the basin will go back to being a field of white salt until the next big storm.
+
 ## Science
 
 ## Math
