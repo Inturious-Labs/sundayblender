@@ -1,9 +1,9 @@
 ---
-title: Title Placeholder
+title: "When Heroes Go Too Far: Dunesday Is Here"
 date: 2026-12-20
 issue: 75
-slug: title-placeholder-1220
-description: Description placeholder - brief summary of this issue
+slug: when-heroes-go-too-far-dunesday-is-here
+description: "Heroes collide on Dunesday at the box office, Titan hints at the origins of life, Death Valley fills with a rare lake, and records fall across sports."
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
 featured_image_alt: "Hero image alt text placeholder"
@@ -16,10 +16,10 @@ podcast:
   duration: 0
   filesize: 0
   shownotes: |
-    In issue #75 (2026-12-20): Description placeholder - brief summary of this issue
+    In issue #75 (2026-12-20): Heroes collide on Dunesday at the box office, Titan hints at the origins of life, Death Valley fills with a rare lake, and records fall across sports.
 
     📖 Read the full newsletter article with pictures, comments, and likes:
-    https://weekly.sundayblender.com/p/title-placeholder-1220/
+    https://weekly.sundayblender.com/p/when-heroes-go-too-far-dunesday-is-here/
 
     The Sunday Blender is a weekly newsletter that reports top trending news around the world. It's made for curious English-speaking kids aged 8~15 who aspire for a bigger world and nurture a life-long habit of reading. Every new issue is delivered to your email inbox on Saturday. Each issue comes with 20~25 stories. Each story has no more than 100 words, in plain English with a picture. These stories cover Technology, Global, Economy & Finance, Nature & Environment, Science, Lifestyle & Culture, Sports, History, Art, and Comedy. It's about 10~15 minutes of reading time.
 
