@@ -3,7 +3,7 @@ title: "When Heroes Go Too Far: Dunesday Is Here"
 date: 2026-12-20
 issue: 75
 slug: when-heroes-go-too-far-dunesday-is-here
-description: "Heroes collide on Dunesday at the box office, Titan hints at the origins of life, Death Valley fills with a rare lake, and records fall across sports."
+description: "Both Doctor Doom and Paul Atreides wanted to save the world. They did, and out of its ashes rose a far more menacing one. Hey Dario, listen up!"
 keywords: ["news for kids", "kids news", "children's news", "news for teens", "kid-friendly news", "weekly news for kids", "current events for kids", "world news for children", "educational news"]
 featured_image: "hero.jpg"
 featured_image_alt: "Hero image alt text placeholder"
@@ -16,7 +16,7 @@ podcast:
   duration: 0
   filesize: 0
   shownotes: |
-    In issue #75 (2026-12-20): Heroes collide on Dunesday at the box office, Titan hints at the origins of life, Death Valley fills with a rare lake, and records fall across sports.
+    In issue #75 (2026-12-20): Both Doctor Doom and Paul Atreides wanted to save the world. They did, and out of its ashes rose a far more menacing one. Hey Dario, listen up!
 
     📖 Read the full newsletter article with pictures, comments, and likes:
     https://weekly.sundayblender.com/p/when-heroes-go-too-far-dunesday-is-here/
