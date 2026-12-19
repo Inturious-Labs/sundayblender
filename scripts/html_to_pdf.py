@@ -667,6 +667,22 @@ def clean_html_for_pdf(html_path, working_dir):
                     wrapper.append(child)
             body.append(wrapper)
 
+    # Rewrite localhost/absolute story image URLs to local file:// paths so Chrome headless
+    # embeds story images regardless of whether the Hugo dev server is running.
+    html_dir = Path(html_path).parent
+    for img in soup.find_all('img'):
+        src = img.get('src')
+        if not src:
+            continue
+        local_path = None
+        if src.startswith('http://localhost') or src.startswith('http://127.0.0.1'):
+            path_part = re.sub(r'^https?://[^/]+', '', src)
+            local_path = html_dir / Path(path_part).name
+        elif src.startswith('/'):
+            local_path = html_dir / Path(src).name
+        if local_path and local_path.exists():
+            img['src'] = f"file://{local_path}"
+
     # Create a temporary cleaned HTML file
     temp_html_path = html_path.parent / 'temp_cleaned.html'
     with open(temp_html_path, 'w', encoding='utf-8') as f:
