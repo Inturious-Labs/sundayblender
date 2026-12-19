@@ -73,6 +73,10 @@ One of the driest places on Earth has a lake right now. **Death Valley**, a dese
 
 ## Science
 
+![Saturn and its moon Titan against a black sky](./titan.jpg)
+
+Science fiction writers have imagined aliens on **Titan**, the largest moon of **Saturn**, for decades. On `December 14`, scientists announced that they had found something real there: a chemical that could be one of the first steps toward life. It is called methanimine, and it was floating in Titan's thick, hazy air. On its own, it is just a simple gas. But it can be a starting point for making amino acids, the small pieces that build the proteins in every living thing, and for one of the parts of DNA. Scientists found it from Earth, using a group of radio telescopes in **Chile** that can recognize each chemical by its own pattern of radio waves, a bit like a fingerprint. This does not mean that anything is alive on Titan. It is a strange and freezing place, about `minus 180 degrees Celsius`, where the rain, rivers and lakes are made of liquid methane instead of water. But scientists think its chemistry may be similar to that of Earth before life began. **NASA** plans to send a flying robot called **Dragonfly** to take a closer look. It is due to launch in `2028` and reach Titan in `2034`.
+
 ## Math
 
 ![Illustration of the river crossing puzzle with a farmer, wolf, goat, cabbage, and boat](./river-crossing-puzzle.jpg)
