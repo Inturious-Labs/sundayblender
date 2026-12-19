@@ -53,6 +53,10 @@ podcast:
 
 ## Economy & Finance
 
+![SpaceX rocket on a launch tower beside the words 'SpaceX Stock for Children'](./spacex-shares-for-children.jpg)
+
+**Elon Musk** wants every child in **America** to own a piece of his rocket company. Children in the **United States** are set to receive two shares of **SpaceX**, one from the company and one from Musk himself, and he says the first could arrive on `December 22`. A share is a tiny slice of a company, so its value goes up and down with the business. At about `$150` each, two shares are worth around `$300` per child. If all of the roughly `70 million` children who qualify got theirs, the gift would be worth more than `$20 billion`. The shares go into **Trump Accounts**, investment accounts for children that the **U.S. government** created, and a parent has to claim the account first, which most have not done yet. Nobody will be able to cash in right away. The shares generally have to stay put for five years, or until the end of the year the child turns `17`, whichever comes first. SpaceX only started trading on the stock market in June, and by late July its shares had lost about half of their peak price. Musk says he plans to give every American child another share each year.
+
 ## Nature & Environment
 
 ## Science
