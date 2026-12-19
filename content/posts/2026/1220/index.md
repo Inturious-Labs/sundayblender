@@ -95,6 +95,10 @@ On `December 20, 1812`, two German brothers in their twenties, **Jacob and Wilhe
 
 ## Art of the Week
 
+![Giorgio Morandi's still life with bottles, jugs, and a yellow conical bottle](./morandi-natura-morta.jpg)
+
+**Giorgio Morandi**, the Italian artist, spent about `40 years` painting mostly the same thing: the bottles, boxes and jugs in his bedroom. Born in **Bologna** in `1890`, he lived there all his life and shared an apartment with his mother and three sisters. For `15 years` he taught drawing in elementary schools. His bedroom was also his studio, and the cleaner was told never to touch the objects there, which gathered a thick coat of dust. Morandi removed their labels and sometimes covered them in gray or white paint, so only their shapes were left. Then he arranged them on a table, which could take weeks, and painted them in soft grays, browns and creams. He often painted the same group again with only small changes. Most of these pictures are titled **Natura morta**, Italian for "still life." One of the best known, from about `1948`, shows seven objects crowded together, with a square yellow bottle in front. That same year he won the top painting prize at the **Venice Biennale**, one of the world's biggest art shows. Morandi did not visit **Paris** until he was in his sixties. His studio in Bologna has been preserved, bottles included.
+
 ## Funny
 
 ![Two men in costume outside a movie theater, one holding a bucket of popcorn](./ny-chalamet-doomday.jpg)
