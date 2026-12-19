@@ -67,6 +67,10 @@ Two years ago, the **Nike Pegasus** was the most popular running shoe on **Strav
 
 ## Sports
 
+![An Se-young lunging with her badminton racket on a red court](./an-se-young-badminton.jpg)
+
+**An Se-young**, the South Korean badminton star, played `75` singles matches in `2026` and lost only two of them, both to the same opponent. **Wang Zhiyi** of **China** beat her in the **All England Open** final in March. After that, An won `57` matches in a row, becoming world champion in **New Delhi** and winning gold at the **Asian Games** in **Japan**. By the time she reached the **World Tour Finals** in **Hangzhou**, the last tournament of the season, she had `11` titles. That tied the record for singles titles in one year, which she shares with **Kento Momota**, who did it in the men's game in `2019`. One more would have made the record hers alone. On `December 11`, Wang won `21-11`, `21-15` in their group match, and An was out before the semifinals even though she had won her other two matches. Her winning streak ended two short of the women's singles record, set by **Indonesia**'s **Susi Susanti** in the `1990s`. Wang went on to win the tournament on `December 13`, beating her Chinese teammate **Chen Yufei** in the final. An, who is `24`, has now won `11` titles two years in a row.
+
 ## This Day in History
 
 ![Jacob and Wilhelm Grimm portrait](./grimm.jpg)
