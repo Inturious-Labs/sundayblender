@@ -57,6 +57,10 @@ podcast:
 
 ## Lifestyle, Entertainment & Culture
 
+![Two runners wearing Asics running shoes on a rooftop](./strava-running-shoes.jpg)
+
+Two years ago, the **Nike Pegasus** was the most popular running shoe on **Strava**, an app that more than `250 million` people use to record their workouts. In this year's report, published on `December 1`, it is not in the top three. The **Asics Novablast**, a soft and bouncy shoe with a thick sole, came first for the second year in a row, followed by the **Adidas Adizero Evo SL** and the **Hoka Clifton**. Local favorites are rising too. The number of runners wearing **Kiprun** in **France** more than doubled, and so did the number wearing the Chinese brand **Xtep** in **Malaysia** and the **Philippines**. **Brazil**'s **Olympikus** entered the top `10` brands for the first time. The report also looks at how people run. **Denmark** was the fastest country for the fifth year in a row, with an average pace of `5 minutes 39 seconds per kilometer`, just ahead of **Ireland**. When heat waves hit **Europe** this summer, workouts that started before `7 a.m.` jumped by `44%`.
+
 ## Sports
 
 ## This Day in History
